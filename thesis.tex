@@ -120,6 +120,19 @@
 \usepackage{amssymb,amsthm}
 \usepackage{amsmath}
 
+%% my packages and settings
+
+%% my newcommands
+
+\newenvironment{inshort}{
+  \colorlet{shadecolor}{kulprimaryblue!30!white}
+  \begin{shaded}
+  \textbf{In short:} 
+  
+  }%
+  {
+    \end{shaded}
+}
 
 % this line will be replaced to create a diff
 % (see make_diff.sh)
@@ -170,6 +183,11 @@
 
 \includechapter{introduction}
 \includechapter{manual} % Remove this chapter
+\includechapter{ch2}
+\includechapter{ch3}
+\includechapter{ch4}
+\includechapter{ch5}
+\includechapter{ch6}
 
 % Insert here your own chapters
 % Chapters are expected to be in a tex-file with the given name dot
